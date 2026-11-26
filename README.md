@@ -12,3 +12,6 @@ Sorting](./homework/SelectionSorting.pde)
 
 <img width="420" height="317" alt="hw1(3)" src="https://github.com/user-attachments/assets/a68a8768-5502-464d-a5ce-a2e9461257c9" />
 
+
+### Homework3
+<img width="983" height="485" alt="hw2(1)" src="https://github.com/user-attachments/assets/6d8f2d8d-a66d-48c4-b3b5-c0c5c0ab5632" />
